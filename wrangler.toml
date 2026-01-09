@@ -1,0 +1,17 @@
+name = "cricket-tournament"
+compatibility_date = "2023-12-01"
+pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "cricket_tournament_db"
+database_name = "cricket-tournament-db"
+database_id = "68116552-4600-4aa3-8c24-43adca301156"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "9dc26395b8674505b3eb9f1f5dbe5f0e"
+
+[vars]
+ENVIRONMENT = "production"
+API_VERSION = "2.0"
+DATA_STRUCTURE = "hierarchical"
